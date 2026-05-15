@@ -1,0 +1,15 @@
+.claude/
+.codex-logs/
+.swarm/
+.next/
+node_modules/
+ruvector.db
+*.log
+*.out.log
+*.err.log
+artifacts-*.png
+BIS-*.md
+dev-*.log
+dev-*.combined.log
+dev-*.out.log
+dev-*.err.log

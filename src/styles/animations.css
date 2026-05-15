@@ -1,0 +1,516 @@
+/* ============================================================================
+   ANIMATION TOKEN SYSTEM
+   
+   Centralized animation definitions with respect for prefers-reduced-motion.
+   All animations should use these tokens for consistency.
+   
+   Usage:
+   - HTML/CSS: class="anim-fade-in" or style="animation: var(--keyframe-fadeIn)"
+   - React: const duration = 'var(--duration-normal)' // 300ms
+============================================================================ */
+
+:root {
+  /* ─────────────────────────────────────────────────────────────────────
+     ANIMATION DURATIONS
+     ───────────────────────────────────────────────────────────────────── */
+  --duration-instant: 0ms;
+  --duration-fast: 150ms;
+  --duration-normal: 300ms;
+  --duration-slow: 500ms;
+  --duration-slower: 750ms;
+  --duration-slowest: 1000ms;
+
+  /* ─────────────────────────────────────────────────────────────────────
+     EASING FUNCTIONS
+     ───────────────────────────────────────────────────────────────────── */
+  --easing-linear: linear;
+  --easing-ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --easing-ease-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --easing-ease-in-out: cubic-bezier(0.42, 0, 0.58, 1);
+
+  /* Smooth, natural motion (Apple-style) */
+  --easing-smooth: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+
+  /* Spring-like physics */
+  --easing-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --easing-bounce: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+  /* ─────────────────────────────────────────────────────────────────────
+     SLIDE DISTANCES (for translateY/translateX animations)
+     ───────────────────────────────────────────────────────────────────── */
+  --slide-distance-sm: 4px;
+  --slide-distance-md: 8px;
+  --slide-distance-lg: 16px;
+  --slide-distance-xl: 24px;
+  --slide-distance-2xl: 32px;
+
+  /* ─────────────────────────────────────────────────────────────────────
+     STAGGER DELAY (for list item animations)
+     ───────────────────────────────────────────────────────────────────── */
+  --stagger-base: 50ms;
+}
+
+/* ============================================================================
+   KEYFRAME ANIMATIONS
+============================================================================ */
+
+/* ─────────────────────────────────────────────────────────────────────
+   Fade Animations
+───────────────────────────────────────────────────────────────────── */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(var(--slide-distance-lg));
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeOutDown {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(var(--slide-distance-lg));
+  }
+}
+
+/* ─────────────────────────────────────────────────────────────────────
+   Slide Animations
+───────────────────────────────────────────────────────────────────── */
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(var(--slide-distance-xl));
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideOutDown {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(var(--slide-distance-xl));
+  }
+}
+
+@keyframes slideInDown {
+  from {
+    opacity: 0;
+    transform: translateY(calc(-1 * var(--slide-distance-xl)));
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideOutUp {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(calc(-1 * var(--slide-distance-xl)));
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(calc(-1 * var(--slide-distance-xl)));
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideOutRight {
+  from {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateX(var(--slide-distance-xl));
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(var(--slide-distance-xl));
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideOutLeft {
+  from {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateX(calc(-1 * var(--slide-distance-xl)));
+  }
+}
+
+/* ─────────────────────────────────────────────────────────────────────
+   Scale Animations
+───────────────────────────────────────────────────────────────────── */
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes scaleOut {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+}
+
+@keyframes scaleInCenter {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ─────────────────────────────────────────────────────────────────────
+   Rotate Animations
+───────────────────────────────────────────────────────────────────── */
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+/* ─────────────────────────────────────────────────────────────────────
+   Bounce Animations
+───────────────────────────────────────────────────────────────────── */
+
+@keyframes bounceIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+  70% {
+    transform: scale(0.9);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes bounceUp {
+  from {
+    opacity: 0;
+    transform: translateY(var(--slide-distance-2xl)) scaleY(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scaleY(1);
+  }
+}
+
+/* ============================================================================
+   UTILITY CLASSES
+============================================================================ */
+
+/* ─────────────────────────────────────────────────────────────────────
+   Fade Utilities
+───────────────────────────────────────────────────────────────────── */
+
+.anim-fade-in {
+  animation: fadeIn var(--duration-normal) var(--easing-ease-out) forwards;
+}
+
+.anim-fade-out {
+  animation: fadeOut var(--duration-normal) var(--easing-ease-in) forwards;
+}
+
+.anim-fade-in-up {
+  animation: fadeInUp var(--duration-normal) var(--easing-ease-out) forwards;
+}
+
+.anim-fade-out-down {
+  animation: fadeOutDown var(--duration-normal) var(--easing-ease-in) forwards;
+}
+
+/* ─────────────────────────────────────────────────────────────────────
+   Slide Utilities
+───────────────────────────────────────────────────────────────────── */
+
+.anim-slide-in-up {
+  animation: slideInUp var(--duration-normal) var(--easing-ease-out) forwards;
+}
+
+.anim-slide-out-down {
+  animation: slideOutDown var(--duration-normal) var(--easing-ease-in) forwards;
+}
+
+.anim-slide-in-down {
+  animation: slideInDown var(--duration-normal) var(--easing-ease-out) forwards;
+}
+
+.anim-slide-out-up {
+  animation: slideOutUp var(--duration-normal) var(--easing-ease-in) forwards;
+}
+
+.anim-slide-in-left {
+  animation: slideInLeft var(--duration-normal) var(--easing-ease-out) forwards;
+}
+
+.anim-slide-in-right {
+  animation: slideInRight var(--duration-normal) var(--easing-ease-out) forwards;
+}
+
+/* ─────────────────────────────────────────────────────────────────────
+   Scale Utilities
+───────────────────────────────────────────────────────────────────── */
+
+.anim-scale-in {
+  animation: scaleIn var(--duration-normal) var(--easing-ease-out) forwards;
+}
+
+.anim-scale-out {
+  animation: scaleOut var(--duration-normal) var(--easing-ease-in) forwards;
+}
+
+.anim-scale-in-center {
+  animation: scaleInCenter var(--duration-normal) var(--easing-ease-out) forwards;
+}
+
+/* ─────────────────────────────────────────────────────────────────────
+   Continuous Animations (loops)
+───────────────────────────────────────────────────────────────────── */
+
+.anim-spin {
+  animation: spin 1s linear infinite;
+}
+
+.anim-pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.anim-shimmer {
+  animation: shimmer 2s infinite;
+  background: linear-gradient(
+    90deg,
+    var(--color-surface) 0%,
+    var(--color-border) 50%,
+    var(--color-surface) 100%
+  );
+  background-size: 200% 100%;
+}
+
+/* ─────────────────────────────────────────────────────────────────────
+   Bounce Utilities
+───────────────────────────────────────────────────────────────────── */
+
+.anim-bounce-in {
+  animation: bounceIn var(--duration-slow) var(--easing-spring) forwards;
+}
+
+.anim-bounce-up {
+  animation: bounceUp var(--duration-slow) var(--easing-spring) forwards;
+}
+
+/* ─────────────────────────────────────────────────────────────────────
+   Stagger Utilities (for list items)
+   
+   Usage:
+   <li class="anim-fade-in-up anim-stagger-item" style="--anim-index: 0">Item 1</li>
+   <li class="anim-fade-in-up anim-stagger-item" style="--anim-index: 1">Item 2</li>
+───────────────────────────────────────────────────────────────────── */
+
+.anim-stagger-item {
+  --anim-index: 0;
+  --anim-delay: calc(var(--anim-index) * var(--stagger-base));
+  animation-delay: var(--anim-delay);
+}
+
+/* ─────────────────────────────────────────────────────────────────────
+   Duration Modifiers
+───────────────────────────────────────────────────────────────────── */
+
+.anim-duration-fast {
+  animation-duration: var(--duration-fast);
+}
+
+.anim-duration-normal {
+  animation-duration: var(--duration-normal);
+}
+
+.anim-duration-slow {
+  animation-duration: var(--duration-slow);
+}
+
+.anim-duration-slower {
+  animation-duration: var(--duration-slower);
+}
+
+/* ─────────────────────────────────────────────────────────────────────
+   Easing Modifiers
+───────────────────────────────────────────────────────────────────── */
+
+.anim-ease-in {
+  animation-timing-function: var(--easing-ease-in);
+}
+
+.anim-ease-out {
+  animation-timing-function: var(--easing-ease-out);
+}
+
+.anim-ease-in-out {
+  animation-timing-function: var(--easing-ease-in-out);
+}
+
+.anim-ease-spring {
+  animation-timing-function: var(--easing-spring);
+}
+
+/* ============================================================================
+   RESPECT USER MOTION PREFERENCES
+   
+   WCAG Success Criterion 2.3.3: Motion from Interactions (AAA)
+   If the user has enabled "Reduce motion" in their OS settings,
+   all animations will be disabled.
+============================================================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  /* Disable all animations */
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  /* Explicitly disable specific animations */
+  .anim-spin,
+  .anim-pulse,
+  .anim-shimmer,
+  .anim-fade-in,
+  .anim-fade-out,
+  .anim-fade-in-up,
+  .anim-fade-out-down,
+  .anim-slide-in-up,
+  .anim-slide-out-down,
+  .anim-slide-in-down,
+  .anim-slide-out-up,
+  .anim-slide-in-left,
+  .anim-slide-in-right,
+  .anim-scale-in,
+  .anim-scale-out,
+  .anim-scale-in-center,
+  .anim-bounce-in,
+  .anim-bounce-up {
+    animation: none !important;
+  }
+
+  /* Show final state immediately */
+  [class*="anim-"] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* ============================================================================
+   TV MODE ENHANCEMENTS
+   
+   On TV screens (2560px+), increase animation duration slightly for
+   comfortable viewing from distance.
+============================================================================ */
+
+@media (min-width: 2560px) {
+  :root {
+    /* Increase durations by 50ms for better visibility from distance */
+    --duration-fast: 200ms;
+    --duration-normal: 350ms;
+    --duration-slow: 550ms;
+    --duration-slower: 800ms;
+  }
+
+  /* Slightly slower stagger for TV viewing */
+  .anim-stagger-item {
+    --stagger-base: 75ms;
+  }
+}

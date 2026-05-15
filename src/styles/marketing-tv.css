@@ -1,0 +1,167 @@
+/* Marketing TV themes: align /marketing with the public Vestibular and Extensao dashboards. */
+.amf-scope.marketing-theme-vestibular {
+  --bg-0: #E3EBF8;
+  --bg-1: #EEF3FC;
+  --bg-2: #E4EEF9;
+  --bg-3: #D7E6F5;
+  --bg-hover: #D7E6F5;
+  --line: rgba(15, 31, 69, 0.10);
+  --line-2: rgba(15, 31, 69, 0.16);
+
+  --color-background: #E3EBF8;
+  --color-foreground: #0f1f45;
+  --color-surface: #EEF3FC;
+  --color-surface-variant: #E4EEF9;
+  --color-surface-hover: #D7E6F5;
+  --color-border: rgba(15, 31, 69, 0.12);
+  --color-border-subtle: rgba(15, 31, 69, 0.07);
+  --color-on-surface: #0f1f45;
+  --color-on-surface-secondary: rgba(15, 31, 69, 0.65);
+  --color-on-surface-tertiary: rgba(15, 31, 69, 0.42);
+  --color-gold: #d4a000;
+  --color-gold-dim: rgba(212, 160, 0, 0.14);
+  --color-green: #00924a;
+  --color-green-dim: rgba(0, 146, 74, 0.12);
+  --color-blue: #1a4db5;
+  --color-blue-dim: rgba(26, 77, 181, 0.12);
+  --color-red: #d63031;
+  --color-red-dim: rgba(214, 48, 49, 0.12);
+  --color-bg-card: #EEF3FC;
+  --color-bg-card-hover: #E4EEF9;
+  --color-bg-subtle: rgba(15, 31, 69, 0.06);
+  --color-text-primary: #0f1f45;
+  --color-text-secondary: #2e4a7a;
+  --color-text-muted: rgba(15, 31, 69, 0.48);
+  --color-accent: #1a4db5;
+
+  --ink-0: #0f1f45;
+  --ink-1: #2e4a7a;
+  --ink-2: rgba(15, 31, 69, 0.60);
+  --ink-3: rgba(15, 31, 69, 0.42);
+
+  --brand: #1a4db5;
+  --brand-soft: rgba(26, 77, 181, 0.12);
+  --brand-line: rgba(26, 77, 181, 0.28);
+  --brand-ink: #ffffff;
+
+  --pos: #00924a;
+  --pos-soft: rgba(0, 146, 74, 0.12);
+  --neg: #d63031;
+  --neg-soft: rgba(214, 48, 49, 0.12);
+  --warn: #d4a000;
+  --warn-soft: rgba(212, 160, 0, 0.14);
+  --info: #0097a7;
+  --info-soft: rgba(0, 151, 167, 0.12);
+
+  color-scheme: light;
+  color: var(--ink-0);
+  background-color: var(--bg-0);
+}
+
+.amf-scope.marketing-theme-extensao {
+  --bg-0: #E2F0E9;
+  --bg-1: #EBF5EF;
+  --bg-2: #E0EDE7;
+  --bg-3: #D3E8DB;
+  --bg-hover: #D3E8DB;
+  --line: rgba(11, 46, 28, 0.10);
+  --line-2: rgba(11, 46, 28, 0.16);
+
+  --color-background: #E2F0E9;
+  --color-foreground: #0b2e1c;
+  --color-surface: #EBF5EF;
+  --color-surface-variant: #E0EDE7;
+  --color-surface-hover: #D3E8DB;
+  --color-border: rgba(11, 46, 28, 0.12);
+  --color-border-subtle: rgba(11, 46, 28, 0.07);
+  --color-on-surface: #0b2e1c;
+  --color-on-surface-secondary: rgba(11, 46, 28, 0.65);
+  --color-on-surface-tertiary: rgba(11, 46, 28, 0.42);
+  --color-gold: #d4a000;
+  --color-gold-dim: rgba(212, 160, 0, 0.14);
+  --color-green: #0f7a3e;
+  --color-green-dim: rgba(15, 122, 62, 0.12);
+  --color-blue: #1a5fb5;
+  --color-blue-dim: rgba(26, 95, 181, 0.12);
+  --color-red: #d63031;
+  --color-red-dim: rgba(214, 48, 49, 0.12);
+  --color-bg-card: #EBF5EF;
+  --color-bg-card-hover: #E0EDE7;
+  --color-bg-subtle: rgba(11, 46, 28, 0.06);
+  --color-text-primary: #0b2e1c;
+  --color-text-secondary: #1a5c34;
+  --color-text-muted: rgba(11, 46, 28, 0.48);
+  --color-accent: #0f7a3e;
+
+  --ink-0: #0b2e1c;
+  --ink-1: #1a5c34;
+  --ink-2: rgba(11, 46, 28, 0.60);
+  --ink-3: rgba(11, 46, 28, 0.42);
+
+  --brand: #0f7a3e;
+  --brand-soft: rgba(15, 122, 62, 0.12);
+  --brand-line: rgba(15, 122, 62, 0.28);
+  --brand-ink: #ffffff;
+
+  --pos: #0f7a3e;
+  --pos-soft: rgba(15, 122, 62, 0.12);
+  --neg: #d63031;
+  --neg-soft: rgba(214, 48, 49, 0.12);
+  --warn: #d4a000;
+  --warn-soft: rgba(212, 160, 0, 0.14);
+  --info: #1a5fb5;
+  --info-soft: rgba(26, 95, 181, 0.12);
+
+  color-scheme: light;
+  color: var(--ink-0);
+  background-color: var(--bg-0);
+}
+
+.amf-scope.marketing-theme-vestibular .panel,
+.amf-scope.marketing-theme-extensao .panel {
+  box-shadow: none;
+}
+
+.amf-scope.marketing-theme-vestibular .bg-background { background-color: #E3EBF8 !important; }
+.amf-scope.marketing-theme-vestibular .bg-surface { background-color: #EEF3FC !important; }
+.amf-scope.marketing-theme-vestibular .bg-surface-variant { background-color: #E4EEF9 !important; }
+.amf-scope.marketing-theme-vestibular .bg-surface-hover { background-color: #D7E6F5 !important; }
+.amf-scope.marketing-theme-vestibular .text-on-surface { color: #0f1f45 !important; }
+.amf-scope.marketing-theme-vestibular .border-border { border-color: rgba(15, 31, 69, 0.12) !important; }
+.amf-scope.marketing-theme-vestibular .border-border-subtle { border-color: rgba(15, 31, 69, 0.07) !important; }
+
+.amf-scope.marketing-theme-extensao .bg-background { background-color: #E2F0E9 !important; }
+.amf-scope.marketing-theme-extensao .bg-surface { background-color: #EBF5EF !important; }
+.amf-scope.marketing-theme-extensao .bg-surface-variant { background-color: #E0EDE7 !important; }
+.amf-scope.marketing-theme-extensao .bg-surface-hover { background-color: #D3E8DB !important; }
+.amf-scope.marketing-theme-extensao .text-on-surface { color: #0b2e1c !important; }
+.amf-scope.marketing-theme-extensao .border-border { border-color: rgba(11, 46, 28, 0.12) !important; }
+.amf-scope.marketing-theme-extensao .border-border-subtle { border-color: rgba(11, 46, 28, 0.07) !important; }
+
+.amf-scope.marketing-theme-vestibular header,
+.amf-scope.marketing-theme-extensao header {
+  background: rgba(255, 255, 255, 0.90) !important;
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  border: none !important;
+  border-bottom: 1px solid var(--line) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+.amf-scope.marketing-theme-vestibular header button,
+.amf-scope.marketing-theme-extensao header button {
+  background: var(--ink-0) !important;
+  color: #ffffff !important;
+  border: 1px solid transparent !important;
+  border-radius: 8px !important;
+}
+
+.amf-scope.marketing-theme-vestibular header .rounded-full,
+.amf-scope.marketing-theme-vestibular header .rounded-2xl,
+.amf-scope.marketing-theme-extensao header .rounded-full,
+.amf-scope.marketing-theme-extensao header .rounded-2xl {
+  background: var(--bg-1) !important;
+  border-color: var(--line) !important;
+  box-shadow: none !important;
+}

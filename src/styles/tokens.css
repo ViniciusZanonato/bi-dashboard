@@ -1,0 +1,314 @@
+/**
+ * Design Tokens - Semantic Color System
+ * 
+ * Defines semantic color tokens with light and dark mode variants.
+ * Uses CSS custom properties (variables) for easy theming.
+ * 
+ * Import in components:
+ *   - Use CSS classes: className="text-on-surface bg-surface"
+ *   - Use CSS vars: style={{ color: 'var(--color-on-surface)' }}
+ */
+
+:root {
+  /* ============================================
+     LIGHT MODE (Default)
+     ============================================ */
+
+  /* Backgrounds & Surfaces */
+  --color-bg-primary: #ffffff;
+  --color-bg-secondary: #f8f9fa;
+  --color-bg-tertiary: #f0f1f2;
+  --color-surface: #ffffff;
+  --color-surface-variant: #f5f6f7;
+  --color-surface-hover: #f0f1f2;
+
+  /* Text & Foreground */
+  --color-on-surface: #1a1a1a;
+  --color-on-surface-secondary: #5a5a5a;
+  --color-on-surface-tertiary: #8a8a8a;
+  --color-text-primary: #1a1a1a;
+  --color-text-secondary: #5a5a5a;
+  --color-text-tertiary: #8a8a8a;
+
+  /* Semantic Colors */
+  --color-primary: #0066cc;
+  --color-primary-light: #4d94ff;
+  --color-primary-dark: #003d80;
+  --color-primary-container: #e6f0ff;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #0047b2;
+
+  --color-secondary: #6c4d99;
+  --color-secondary-light: #9975cc;
+  --color-secondary-dark: #4d2e66;
+  --color-secondary-container: #f0e6ff;
+  --color-on-secondary: #ffffff;
+  --color-on-secondary-container: #5a3d80;
+
+  --color-tertiary: #d4a574;
+  --color-tertiary-light: #e6c29e;
+  --color-tertiary-dark: #a67c4a;
+  --color-tertiary-container: #fde9d6;
+  --color-on-tertiary: #ffffff;
+  --color-on-tertiary-container: #8f5e2f;
+
+  --color-error: #d32f2f;
+  --color-error-light: #ff6b6b;
+  --color-error-dark: #b71c1c;
+  --color-error-container: #ffebee;
+  --color-on-error: #ffffff;
+  --color-on-error-container: #b71c1c;
+
+  --color-warning: #f57c00;
+  --color-warning-light: #ffb74d;
+  --color-warning-dark: #e65100;
+  --color-warning-container: #fff3e0;
+  --color-on-warning: #ffffff;
+
+  --color-success: #388e3c;
+  --color-success-light: #66bb6a;
+  --color-success-dark: #1b5e20;
+  --color-success-container: #e8f5e9;
+  --color-on-success: #ffffff;
+
+  --color-info: #1976d2;
+  --color-info-light: #64b5f6;
+  --color-info-dark: #1565c0;
+  --color-info-container: #e3f2fd;
+  --color-on-info: #ffffff;
+
+  /* Borders & Dividers */
+  --color-border: #e0e0e0;
+  --color-border-subtle: #f0f0f0;
+  --color-divider: #e0e0e0;
+
+  /* Accents */
+  --color-gold: #d4a574;
+  --color-gold-light: #e6c29e;
+  --color-gold-dark: #a67c4a;
+  --color-gold-dim: rgba(212, 165, 116, 0.12);
+
+  --color-accent: #0066cc;
+  --color-accent-blue: #0066cc;
+  --color-accent-green: #388e3c;
+  --color-accent-red: #d32f2f;
+  --color-accent-purple: #6c4d99;
+  --color-accent-teal: #00897b;
+
+  /* Opacity & Overlays */
+  --color-scrim: rgba(0, 0, 0, 0.32);
+  --color-shadow: rgba(0, 0, 0, 0.08);
+  --color-overlay: rgba(0, 0, 0, 0.04);
+}
+
+/* ============================================
+   DARK MODE (prefers-color-scheme: dark)
+   ============================================ */
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Backgrounds & Surfaces */
+    --color-bg-primary: #0b0d10;
+    --color-bg-secondary: #111418;
+    --color-bg-tertiary: #161a1f;
+    --color-surface: #161a1f;
+    --color-surface-variant: #1c2128;
+    --color-surface-hover: #232830;
+
+    /* Text & Foreground */
+    --color-on-surface: #f4f5f7;
+    --color-on-surface-secondary: #c8ccd2;
+    --color-on-surface-tertiary: #8a9099;
+    --color-text-primary: #f4f5f7;
+    --color-text-secondary: #c8ccd2;
+    --color-text-tertiary: #8a9099;
+
+    /* Semantic Colors */
+    --color-primary: #4d94ff;
+    --color-primary-light: #b3d9ff;
+    --color-primary-dark: #1a6dd9;
+    --color-primary-container: #003d80;
+    --color-on-primary: #001a4d;
+    --color-on-primary-container: #b3d9ff;
+
+    --color-secondary: #d49dff;
+    --color-secondary-light: #e6b3ff;
+    --color-secondary-dark: #9966cc;
+    --color-secondary-container: #4d2e66;
+    --color-on-secondary: #2d1644;
+    --color-on-secondary-container: #e6b3ff;
+
+    --color-tertiary: #e6c29e;
+    --color-tertiary-light: #ffd9b3;
+    --color-tertiary-dark: #8f5e2f;
+    --color-tertiary-container: #6b4423;
+    --color-on-tertiary: #3d2817;
+    --color-on-tertiary-container: #ffd9b3;
+
+    --color-error: #ff6b6b;
+    --color-error-light: #ffb3b3;
+    --color-error-dark: #cc1111;
+    --color-error-container: #6b1111;
+    --color-on-error: #4d0000;
+    --color-on-error-container: #ffb3b3;
+
+    --color-warning: #ffb74d;
+    --color-warning-light: #ffd699;
+    --color-warning-dark: #cc7700;
+    --color-warning-container: #664d00;
+
+    --color-success: #66bb6a;
+    --color-success-light: #99e699;
+    --color-success-dark: #1b5e20;
+    --color-success-container: #003d0f;
+
+    --color-info: #64b5f6;
+    --color-info-light: #99ccff;
+    --color-info-dark: #1565c0;
+    --color-info-container: #0d47a1;
+
+    /* Borders & Dividers */
+    --color-border: #232830;
+    --color-border-subtle: #2d333d;
+    --color-divider: #2d333d;
+
+    /* Accents */
+    --color-gold: #c4aba6;
+    --color-gold-light: #ffe5e3;
+    --color-gold-dark: #8b5e54;
+    --color-gold-dim: rgba(196, 171, 166, 0.18);
+
+    --color-accent: #4d94ff;
+    --color-accent-blue: #4d94ff;
+    --color-accent-green: #66bb6a;
+    --color-accent-red: #ff6b6b;
+    --color-accent-purple: #d49dff;
+    --color-accent-teal: #4db8a8;
+
+    /* Opacity & Overlays */
+    --color-scrim: rgba(0, 0, 0, 0.48);
+    --color-shadow: rgba(0, 0, 0, 0.24);
+    --color-overlay: rgba(0, 0, 0, 0.12);
+  }
+}
+
+/* ============================================
+   UTILITY CLASSES - Colors
+   ============================================ */
+
+.bg-primary {
+  background-color: var(--color-primary);
+}
+.bg-secondary {
+  background-color: var(--color-secondary);
+}
+.bg-tertiary {
+  background-color: var(--color-tertiary);
+}
+.bg-surface {
+  background-color: var(--color-surface);
+}
+.bg-error {
+  background-color: var(--color-error);
+}
+.bg-success {
+  background-color: var(--color-success);
+}
+.bg-warning {
+  background-color: var(--color-warning);
+}
+.bg-info {
+  background-color: var(--color-info);
+}
+
+.text-primary {
+  color: var(--color-on-primary);
+}
+.text-secondary {
+  color: var(--color-on-secondary);
+}
+.text-surface {
+  color: var(--color-on-surface);
+}
+.text-error {
+  color: var(--color-error);
+}
+.text-success {
+  color: var(--color-success);
+}
+.text-warning {
+  color: var(--color-warning);
+}
+.text-info {
+  color: var(--color-info);
+}
+
+.border-primary {
+  border-color: var(--color-primary);
+}
+.border-secondary {
+  border-color: var(--color-secondary);
+}
+.border-surface {
+  border-color: var(--color-border);
+}
+.border-error {
+  border-color: var(--color-error);
+}
+
+/* ============================================
+   UTILITY CLASSES - Contrast Ratios (WCAG AA)
+   ============================================ */
+
+/* High contrast combinations for accessibility */
+.high-contrast-text {
+  color: var(--color-text-primary);
+}
+
+.medium-contrast-text {
+  color: var(--color-text-secondary);
+}
+
+.low-contrast-text {
+  color: var(--color-text-tertiary);
+}
+
+/* ============================================
+   FOCUS & INTERACTION STATES
+   ============================================ */
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* ============================================
+   ACCESSIBILITY - Color Not Alone
+   ============================================ */
+
+.error-indicator::before {
+  content: "✕ ";
+  color: var(--color-error);
+  font-weight: bold;
+}
+
+.success-indicator::before {
+  content: "✓ ";
+  color: var(--color-success);
+  font-weight: bold;
+}
+
+.warning-indicator::before {
+  content: "⚠ ";
+  color: var(--color-warning);
+  font-weight: bold;
+}
+
+.info-indicator::before {
+  content: "ⓘ ";
+  color: var(--color-info);
+  font-weight: bold;
+}
